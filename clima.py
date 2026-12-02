@@ -6,4 +6,6 @@ def consulta_api(lat,lon):
     return resposta 
 
 
-print(consulta_api(-15.78,-47.93))
+
+if __name__ == "__main__": 
+    consulta_api(-15.78,-47.93)  #Colocando dados fixos apenas para testes iniciais
