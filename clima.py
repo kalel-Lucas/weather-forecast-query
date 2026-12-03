@@ -5,7 +5,12 @@ def consulta_api(lat,lon):
     resposta = dados_http.json()
     return resposta 
 
+def formata_temperatura(dicionario):
+    return f"Temperatura atual: {dicionario['current']['temperature_2m']} {dicionario['current_units']['temperature_2m']}"
 
 
-if __name__ == "__main__": 
-    consulta_api(-15.78,-47.93)  #Colocando dados fixos apenas para testes iniciais
+if __name__ == "__main__":
+    resposta_dict = consulta_api(-15.78,-47.93)
+    texto = formata_temperatura(resposta_dict)
+    print(texto)
+
